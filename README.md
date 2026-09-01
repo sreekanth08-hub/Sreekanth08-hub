@@ -91,11 +91,11 @@ A simple application for managing student information, including adding, updatin
 
 ## 🤝 Connect With Me
 
-💼 **LinkedIn:** [Add your LinkedIn profile]
+💼 **LinkedIn:** www.linkedin.com/in/sreekanth-damodar-2659292ab
 
-📧 **Email:** [Add your email]
+📧 **Email:** dsrikanth901@gmail.com
 
-🌐 **Portfolio:** [Add your portfolio]
+🌐 **Portfolio:** 
 
 ---
 
